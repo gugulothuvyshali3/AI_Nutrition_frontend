@@ -1,20 +1,16 @@
-# AI Nutrition Advisor - Frontend
-
-React + Vite frontend for AI Nutrition Advisor.
-
-## 🚀 Deploy to Vercel
-
-1. Log in to [Vercel](https://vercel.com).
-2. Click **Add New...** -> **Project**.
-3. Import `gugulothuvyshali3/AI_Nutrition_frontend`.
-4. Framework Preset: **Vite** (detected automatically).
-5. Add Environment Variable:
-   - `VITE_API_URL` = `https://<your-backend-app-name>.onrender.com`
-6. Click **Deploy**.
-
-## 💻 Local Development
-
-```bash
-npm install
-npm run dev
-```
+# AI Nutrition Recommendation System
+A web-based application designed to provide nutrition-related recommendations through a simple and user-friendly interface.
+## Overview
+This project focuses on helping users explore nutrition information and receive recommendations through a web application.
+## Technologies Use
+- HTML
+- CSS
+- JavaScript
+## Live Demo
+[View Frontend](https://ai-nutrition-frontend-six.vercel.app)
+## Backend
+[Backend Repository](https://github.com/gugulothuvyshali3/AI_Nutrition_backend)
+## Developer
+Vyshali  
+B.Tech Information Technology  
+Anurag University, Hyderabad
